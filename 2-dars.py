@@ -2,9 +2,9 @@
 #                    Iltimos ushbu matnni oqib chiqing song amallarni bajarishga harakat qiling!!!
 
 
-"""Dars xulosasi
+# Dars xulosasi:
 
-Kompyuter xotirasidagi ma'lumotlar turli toifalarga bo‘linadi: matn (str), butun son (int), kasr son (float), mantiqiy (bool).
+"""Kompyuter xotirasidagi ma'lumotlar turli toifalarga bo‘linadi: matn (str), butun son (int), kasr son (float), mantiqiy (bool).
 Har qanday qiymatning turini tekshirish uchun type() funksiyasidan foydalaniladi.
 Oddiy bo‘lish (/) natijasi Python-da har doim kasr son (float) bo‘ladi (masalan, 8 / 2 = 4.0).
 Butun bo‘lish (//) bo‘linmaning faqat butun qismini ajratib oladi (91 // 2 = 45).
