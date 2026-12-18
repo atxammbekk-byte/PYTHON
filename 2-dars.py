@@ -33,8 +33,7 @@ Vergul va nuqta adashishi: Kasr sonlar vergul bilan emas, nuqta bilan yoziladi: 
 Toifalarni aralashtirish: Matn va sonni to‘g‘ridan-to‘g‘ri qo‘shib bo‘lmaydi: "Yoshim: " + 15 xato beradi (TypeError)."""
 
 
-# Oddiy hisoblash: ------->>>>
-
+# Oddiy hisoblash:
 yigindi = 5 + 5
 ayirma = 10 - 7
 kopaytma = 3 * 4
