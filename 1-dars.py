@@ -1,3 +1,7 @@
+
+#                    Iltimos ushbu matnni oqib chiqing song amallarni bajarishga harakat qiling!!!
+
+
 """Python — sodda sintaksisga ega, o‘qilishi oson va backend, DevOps, sun'iy intellektda yetakchi dasturlash tili.
 Interpretator — biz yozgan Python kodini kompyuter tushunadigan mashina tiliga o‘girib, qatorma-qator bajaruvchi maxsus dastur.
 O‘rnatish paytida "Add python.exe to PATH" katagini belgilash shart, aks holda tizim terminalda python buyrug‘ini topa olmaydi.
