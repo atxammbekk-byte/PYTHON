@@ -108,6 +108,7 @@ print("a" not in fruit)  # False
 # Ozingizni sinab ko‘rish uchun quyidagi masalalarni yeching va natijalarni ekranga chiqaring. Natijalarni print() 
 # funksiyasi orqali chiqarishingiz mumkin.
 
+# Uy-ishi.py faylda ishlab chiqishingiz mumkin.
 # Oson daraja:
 
 # 1------->>>
