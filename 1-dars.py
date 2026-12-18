@@ -1,33 +1,32 @@
-# # Python — sodda sintaksisga ega, o‘qilishi oson va backend, DevOps, sun'iy intellektda yetakchi dasturlash tili.
-# # Interpretator — biz yozgan Python kodini kompyuter tushunadigan mashina tiliga o‘girib, qatorma-qator bajaruvchi maxsus dastur.
-# # O‘rnatish paytida "Add python.exe to PATH" katagini belgilash shart, aks holda tizim terminalda python buyrug‘ini topa olmaydi.
-# # O‘rnatilgan versiyani tekshirish uchun terminalda python --version buyrug‘i beriladi.
-# # Terminalda python deb yozilganda interaktiv rejim (REPL) ochiladi va >>> belgisi chiqadi.
-# # Ilk dasturimiz print("Hello, World!") funksiyasi orqali matnni ekranga chiqaradi.
-# # Katta dasturlar faylda saqlanadi va ularning kengaytmasi .py bo‘ladi.
+"""Python — sodda sintaksisga ega, o‘qilishi oson va backend, DevOps, sun'iy intellektda yetakchi dasturlash tili.
+Interpretator — biz yozgan Python kodini kompyuter tushunadigan mashina tiliga o‘girib, qatorma-qator bajaruvchi maxsus dastur.
+O‘rnatish paytida "Add python.exe to PATH" katagini belgilash shart, aks holda tizim terminalda python buyrug‘ini topa olmaydi.
+O‘rnatilgan versiyani tekshirish uchun terminalda python --version buyrug‘i beriladi.
+Terminalda python deb yozilganda interaktiv rejim (REPL) ochiladi va >>> belgisi chiqadi.
+Ilk dasturimiz print("Hello, World!") funksiyasi orqali matnni ekranga chiqaradi.
+Katta dasturlar faylda saqlanadi va ularning kengaytmasi .py bo‘ladi."""
 
-# # QOSHIMCHA MA'LUMOTLAR: ////////
+# # QOSHIMCHA MA'LUMOTLAR: -------------->>>
 
+"""Nega aynan Python va backend?
+Backend — bu foydalanuvchi ko‘rmaydigan, ammo sayt yoki ilovaning barcha mantiqiy jarayonlari, xavfsizligi va ma'lumotlar bazasi boshqariladigan server qismidir. Masalan, Telegramda xabar yozganingizda uni qabul qilish, do‘stingizga yetkazish, bazada saqlash va botlarni ishlatish backend hisoblanadi. Python tili o‘zining tezkorligi, qulayligi va ulkan ekotizimi tufayli backend va DevOps sohasida dunyodagi birinchi raqamli tanlovlardan biridir.
 
-# Nega aynan Python va backend?
-# Backend — bu foydalanuvchi ko‘rmaydigan, ammo sayt yoki ilovaning barcha mantiqiy jarayonlari, xavfsizligi va ma'lumotlar bazasi boshqariladigan server qismidir. Masalan, Telegramda xabar yozganingizda uni qabul qilish, do‘stingizga yetkazish, bazada saqlash va botlarni ishlatish backend hisoblanadi. Python tili o‘zining tezkorligi, qulayligi va ulkan ekotizimi tufayli backend va DevOps sohasida dunyodagi birinchi raqamli tanlovlardan biridir.
+PATH o‘zi nima va u nega muhim?
+Tasavvur qiling, siz katta kutubxonadasiz. Agar kitoblar ro‘yxati (katalog) bo‘lmasa, kerakli kitobni topish uchun har bir xonani birma-bir ko‘rib chiqishingiz kerak bo‘ladi. Operatsion tizimdagi PATH tizim o‘zgaruvchisi ham xuddi shunday katalogdir. Siz terminalda biror buyruq yozganingizda (masalan, python), operatsion tizim uni aynan PATH ro‘yxatida ko‘rsatilgan papkalardan qidiradi. Agar o‘rnatishda "Add to PATH" belgilanmasa, kompyuter Python qayerda joylashganini bilmay qoladi.
 
-# PATH o‘zi nima va u nega muhim?
-# Tasavvur qiling, siz katta kutubxonadasiz. Agar kitoblar ro‘yxati (katalog) bo‘lmasa, kerakli kitobni topish uchun har bir xonani birma-bir ko‘rib chiqishingiz kerak bo‘ladi. Operatsion tizimdagi PATH tizim o‘zgaruvchisi ham xuddi shunday katalogdir. Siz terminalda biror buyruq yozganingizda (masalan, python), operatsion tizim uni aynan PATH ro‘yxatida ko‘rsatilgan papkalardan qidiradi. Agar o‘rnatishda "Add to PATH" belgilanmasa, kompyuter Python qayerda joylashganini bilmay qoladi.
+Interaktiv rejim (REPL) vs Kod muharriri
+Python ikki xil usulda ishlaydi:
 
-# Interaktiv rejim (REPL) vs Kod muharriri
-# Python ikki xil usulda ishlaydi:
+Interaktiv rejim (REPL - Read-Eval-Print Loop): Terminalda python deb kiritsangiz ochiladi. Har bir qator yozilishi bilan darhol natija beradi. Tezkor hisob-kitoblar va yangi buyruqlarni sinab ko‘rish uchun juda qulay.
+Skript (fayl) rejimi: Kod main.py kabi faylga yoziladi va python main.py orqali ishga tushiriladi. Barcha professional loyihalar aynan shu usulda yoziladi.
+Odatiy xatolar
+Print("Salom") — Python katta va kichik harflarni farqlaydi (case-sensitive). Funksiya nomi kichik harflar bilan print() bo‘lishi kerak.
+print(Salom) — Matnlar albatta qo‘shtirnoq yoki birtirnoq ichida bo‘lishi lozim: print("Salom"). Aks holda NameError yuzaga keladi.
+Qo‘shtirnoqni yopishni unutish: print("Salom) — bu SyntaxError (EOL while scanning string literal) xatosiga olib keladi.
 
-# Interaktiv rejim (REPL - Read-Eval-Print Loop): Terminalda python deb kiritsangiz ochiladi. Har bir qator yozilishi bilan darhol natija beradi. Tezkor hisob-kitoblar va yangi buyruqlarni sinab ko‘rish uchun juda qulay.
-# Skript (fayl) rejimi: Kod main.py kabi faylga yoziladi va python main.py orqali ishga tushiriladi. Barcha professional loyihalar aynan shu usulda yoziladi.
-# Odatiy xatolar
-# Print("Salom") — Python katta va kichik harflarni farqlaydi (case-sensitive). Funksiya nomi kichik harflar bilan print() bo‘lishi kerak.
-# print(Salom) — Matnlar albatta qo‘shtirnoq yoki birtirnoq ichida bo‘lishi lozim: print("Salom"). Aks holda NameError yuzaga keladi.
-# Qo‘shtirnoqni yopishni unutish: print("Salom) — bu SyntaxError (EOL while scanning string literal) xatosiga olib keladi.
-
-# Ozgaruvchilar (Variables)
-# # Ozgaruvchi — bu ma'lumotlarni saqlash uchun ishlatiladigan nomlangan
-#  joy. Masalan, yoshni saqlash uchun age nomli o‘zgaruvchi yaratish mumkin: age = 25. O‘zgaruvchilar nomi harflar, raqamlar va pastki chiziq (_) dan iborat bo‘lishi mumkin, lekin raqam bilan boshlanmasligi kerak.
+Ozgaruvchilar (Variables)
+# Ozgaruvchi — bu ma'lumotlarni saqlash uchun ishlatiladigan nomlangan
+ joy. Masalan, yoshni saqlash uchun age nomli o‘zgaruvchi yaratish mumkin: age = 25. O‘zgaruvchilar nomi harflar, raqamlar va pastki chiziq (_) dan iborat bo‘lishi mumkin, lekin raqam bilan boshlanmasligi kerak."""
 
 # Primitive (oddiy) ma'lumot turlari: ------>
 
