@@ -28,12 +28,26 @@ Ozgaruvchilar (Variables)
 # Ozgaruvchi — bu ma'lumotlarni saqlash uchun ishlatiladigan nomlangan
  joy. Masalan, yoshni saqlash uchun age nomli o‘zgaruvchi yaratish mumkin: age = 25. O‘zgaruvchilar nomi harflar, raqamlar va pastki chiziq (_) dan iborat bo‘lishi mumkin, lekin raqam bilan boshlanmasligi kerak."""
 
+# Atamalar lug'ati: ------->>>>
+
+"""
+3 - str (string)	Belgilar ketma-ketligi, matn toifasi ("Salom")
+1 - int (integer)	Butun sonlar toifasi (10, -5, 0)
+2 - float	O‘nli kasr sonlar toifasi (3.14, 0.5)
+4 - bool (boolean)	Mantiqiy toifa (True yoki False)
+5 - type()	Qiymat yoki o‘zgaruvchining toifasini aniqlovchi funksiya
+"""
+
+# Python dasturlash tili codeni tepadan pastga qarab oqiydi va bajaradi. Shuning uchun codeni yozishda tartibga e'tibor berish muhim. Qayerda joylashganiga etibor berish kerak.
+
+
+# Python dasturlash tilida ma'lumot turlari ikki xil bo‘ladi: primitive (oddiy) va non-primitive (murakkab).
 # Primitive (oddiy) ma'lumot turlari: ------>
 
 str = "Salom, dunyo!"  # Matnli o‘zgaruvchi
 int = 25               # Butun sonli o‘zgaruvchi
-bool = True            # Mantiqiy o‘zgaruvchi (True yoki False)
 float = 3.14          # O‘nlik sonli o‘zgaruvchi
+bool = True            # Mantiqiy o‘zgaruvchi (True yoki False)
 
 # Ozgaruvchilarni ekranga chiqarish:
 
@@ -42,20 +56,42 @@ print(int)   # Butun sonni ekranga chiqaradi
 print(bool)  # Mantiqiy qiymatni ekranga chiqaradi
 print(float) # O‘nlik sonni ekranga chiqaradi
 
-# Ozgaruvchilarni birlashtirish va ularni ekranga chiqarish uchun f-stringlardan foydalanish mumkin:
-print(f"Matn: {str}, Butun son: {int}, Mantiqiy qiymat: {bool}, O‘nlik son: {float}")
-
 # Ozgaruvchilarni o‘zgartirish mumkin:
-str = "Yangi matn"
+str = "Yangi matn" 
 int = 50
 bool = False
 float = 2.71
 
-# Ozgaruvchilar bilan ishlash:
-str_length = len(str)  # Matn uzunligini olish
-int_squared = int ** 2  # Butun sonni kvadratga ko‘tarish
-bool_negation = not bool  # Mantiqiy qiymatni inkor qilish
-float_rounded = round(float, 2)  # O‘nlik sonni yaxlitlash
+# print(str, int, bool, float) # Yangi qiymatlarni ekranga chiqaradi
+# bu ozgaruvchilar joylashuviga etibor bering.
+
+
+# Satr (string) bu belgilar ketma-ketligi bo‘lib, matnni ifodalaydi. U qo‘shtirnoq (" ") yoki birtirnoq (' ') va kop gapli matnlar uchun (""" """) ichida yoziladi. Masalan: "Salom", 'Python' , """Katta matn...""".
+satr = "Python dasturlash tili"
+satr2 = 'Python dasturlash tili'
+satr3 = """Python dasturlash tili bolip u bizga shularni orgatadi..."""
+
+# Son (number) bu raqamlar bilan ifodalangan ma'lumot bo‘lib, ular butun son (int) . Masalan: 10, -5.
+son = 10
+son2 = -5
+
+# O‘nlik son (float) bu raqamlar bilan ifodalangan ma'lumot bo‘lib, ular o‘nlik son (float) . Masalan: 3.14, 2.71.
+float1 = 2.71
+float2 = 3.14
+
+# Mantiqiy (boolean) bu faqat ikkita qiymatga ega bo‘lgan ma'lumot turi: True (rost) yoki False (yolg‘on). Masalan: True, False.
+mantiqiy1 = True
+mantiqiy2 = False
+
+# Katta harf bilan kichik harf bir biriga teng emasligini unutmang: Str va str, Int va int, Bool va bool, Float va float — bu to‘rt xil o‘zgaruvchi hisoblanadi.
+
+print("str" == "Str") # False 
+print("int" == "Int") # False
+print("bool" == "Bool") # False
+print("float" == "Float") # False
+
+# Ozgaruvchilarni birlashtirish va ularni ekranga chiqarish uchun f-stringlardan foydalanish mumkin:
+print(f"Matn: {str}, Butun son: {int}, Mantiqiy qiymat: {bool}, O‘nlik son: {float}")
 
 # Ozgaruvchilar bilan ishlashda ularning turini tekshirish uchun type() funksiyasidan foydalanish mumkin:
 print(type(str))   # <class 'str'>
@@ -64,7 +100,7 @@ print(type(bool))  # <class 'bool'>
 print(type(float)) # <class 'float'>
 
 # Non-primitive (murakkab) ma'lumot turlari: ------>
-# Bularni keyingi darslarda batafsil o‘rganamiz, lekin qisqacha ularni ko‘rib chiqamiz:
+# Bularni keyingi darslarda batafsil o‘rganamiz, lekin qisqacha ularni keltirib o‘tamiz:
 
 list = [1, 2, 3, 4, 5]  # Ro‘yxat (list) o‘zgaruvchi
 tuple = (1, 2, 3, 4, 5)  # Kortej (tuple) o‘zgaruvchi
