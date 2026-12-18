@@ -62,41 +62,34 @@ seconds = total_seconds % 60  # 5 sekund
 
 # Ozingizni sinab ko‘rish uchun quyidagi masalalarni yeching va natijalarni ekranga chiqaring. Natijalarni print() funksiyasi orqali chiqarishingiz mumkin.
 
+# Uy-ishi.py degan yangi faly yarating va quyidagi masalarni yeching. 
 # Oson daraja:
 
 # 1------->>>
 """91 ni 2 ga bo‘lgandagi butun qism va qoldiqni toping."""
-# javob:
 
 # 2------->>> 
 """8 ni 3 ga bo‘lgandagi butun qism va qoldiqni toping."""
-# javob:
 
 # 3------->>>
 """10 ni 0 ga bo‘lishga harakat qiling va xatolikni kuzating."""
-# javob:
 
 # 4------->>>
 """3.14 va 2.71 ni qo‘shing va natijani ekranga chiqaring."""
-# javob:
 
 # 5------->>> 
 """5 ni 3 ga bo‘lgandagi natijani oddiy bo‘lish (/) va butun bo‘lish (//) orqali hisoblang va farqni tushuntiring."""
-# javob:
 
 # Orta daraja:
 
 # 1------->>>
 """29 sonini 4 ga bo‘lgandagi qoldiqni % operatori orqali hisoblang va natijani quyidagicha chiqaring: 29 ni 4 ga bo'lganda qoldiq: ...Kutiladigan natija: 29 ni 4 ga bo'lganda qoldiq: 1"""
-# javob:
 
 # 2------->>>
 """100 sonini 3 ga bo‘lgandagi butun qism va qoldiqni hisoblang va natijani quyidagicha chiqaring: 100 ni 3 ga bo'lganda butun qism: ... va qoldiq: ...Kutiladigan natija: 100 ni 3 ga bo'lganda butun qism: 33 va qoldiq: 1"""
-# javob:
 
 # 3------->>>
 """7 sonini 2 ga bo‘lgandagi natijani oddiy bo‘lish (/) va butun bo‘lish (//) orqali hisoblang va farqni tushuntiring. Natijani quyidagicha chiqaring: 7 ni 2 ga bo'lganda oddiy bo'lish: ... va butun bo'lish: ...Kutiladigan natija: 7 ni 2 ga bo'lganda oddiy bo'lish: 3.5 va butun bo'lish: 3"""
-# javob:
 
 
 # Qiyin daraja:
